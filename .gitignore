@@ -1,0 +1,8 @@
+# 모든 .exe 실행 파일
+*.log
+# 모든 .pyc
+*.pyc
+
+*.cfg
+
+*.env
