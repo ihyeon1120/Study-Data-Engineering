@@ -3,6 +3,7 @@
 import requests
 import pandas as pd
 import psycopg2
+from airflow.models import Variable
 
 def get_and_process_weather_data():
     """
@@ -11,7 +12,7 @@ def get_and_process_weather_data():
     """
     
     # --- 1. API 요청 ---
-    API_KEY = "8e9b3007de84f0b8aad18fc6baff426a"
+    API_KEY = API_KEY = Variable.get("openweathermap_api_key")
     CITY_NAME = "Seoul"
     params = {'q': f'{CITY_NAME},KR', 'units': 'metric', 'lang': 'kr', 'appid': API_KEY, 'cnt': 8}
     base_url = "https://api.openweathermap.org/data/2.5/forecast"
