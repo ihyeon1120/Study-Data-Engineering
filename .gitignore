@@ -6,3 +6,10 @@
 *.cfg
 
 *.env
+# 모든 하위 폴더의 logs 디렉터리 무시
+*/logs/
+*/logs/**
+
+# 혹시 nested logs 폴더가 여러 단계 있을 수도 있으니 더 안전하게
+**/logs/
+**/logs/****/logs/
