@@ -21,5 +21,5 @@ with DAG(
     
     collect_weather_task = PythonOperator(
         task_id='get_and_process_weather_data',
-        python_callable=get_and_process_weather_data # <-- 이 태스크가 실행할 파이썬 함수를 지정
+        python_callable=get_and_process_weather_data 
     )
